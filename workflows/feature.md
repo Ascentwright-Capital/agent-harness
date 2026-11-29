@@ -16,6 +16,10 @@ do not start the next step before it holds. A repository can extend a step in it
    passing test.
 5. **Review your own diff twice.** First for duplication and dead code, then for wrong results,
    missing checks, money, time and auth. Done when the second pass finds nothing new.
+5a. **Security review.** If the change touches customer data, sign-in, payments, uploads, an AI
+   feature, backups or infrastructure, check it against "Secure coding" in
+   [`../security.md`](../security.md) and run the security review skills. Done when every finding is
+   fixed or explained in the pull request.
 6. **Verify.** Run the change the way it ships, capture screenshots and a demo video, look at them,
    and publish them to the branch, as in [`verify.md`](verify.md). Done when the evidence shows every
    "Done when" item working.

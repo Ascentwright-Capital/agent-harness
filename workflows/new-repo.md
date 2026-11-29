@@ -1,6 +1,6 @@
 # New repository
 
-Ken creates repositories in the org. Then, in the first pull request:
+The reviewer (see "Who reviews" in [`../standards.md`](../standards.md)) creates repositories in the org. Then, in the first pull request:
 
 1. Mount the harness:
    `git submodule add https://github.com/Ascentwright-Capital/agent-harness .agents/shared`
@@ -21,5 +21,9 @@ Ken creates repositories in the org. Then, in the first pull request:
    Add "Ascentwright PR evidence" too, and set its `ui-paths` to the files people see: it fails a
    pull request that does not show the change working.
 7. Add a README that says what the repository is and how to run it.
-8. After the merge, Ken turns on: squash merge only, delete branches after merge, and (where the plan
+8. If the repository stores customer data: write its data rules in `AGENTS.md` (which outside
+   services it may use, retention, who to tell in an incident), turn on the security review skills,
+   and set up backups and the first restore test as in [`../security.md`](../security.md) before any
+   real customer is added.
+9. After the merge, the reviewer turns on: squash merge only, delete branches after merge, and (where the plan
    allows) a rule on `main` that requires a pull request and passing CI.

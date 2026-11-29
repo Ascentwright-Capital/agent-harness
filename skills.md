@@ -7,7 +7,7 @@ Nothing from upstream is copied here. Skills we write ourselves live in
 [`plugins/ascentwright/`](plugins/ascentwright/), the `ascentwright` plugin.
 
 [standards.md](standards.md) and the repository's `AGENTS.md` win over any skill. Where a skill says
-to proceed without asking, the "Ask Ken" rule still applies. Where a skill opens, merges or
+to proceed without asking, the "Ask the reviewer" rule still applies. Where a skill opens, merges or
 force pushes a pull request, the hard rules still apply.
 
 ## Core plugins
@@ -40,7 +40,7 @@ Listed in the marketplace and off by default. Turn one on in the repository that
 | `impeccable` | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Frontend design polish, audit and critique. Runs hooks after edits. |
 | `frontend-design`, `webapp-testing`, `skill-creator` | [anthropics/skills](https://github.com/anthropics/skills) | Building an interface, testing a web app with Playwright, writing a skill. |
 | `web-design-guidelines`, `react-best-practices` | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | Reviewing UI code; React and Next.js performance. |
-| `differential-review`, `insecure-defaults`, `supply-chain-risk-auditor` | [trailofbits/skills](https://github.com/trailofbits/skills) | Security review of a change, of configuration, and of dependencies. |
+| `differential-review`, `insecure-defaults`, `supply-chain-risk-auditor` | [trailofbits/skills](https://github.com/trailofbits/skills) | Security review of a change, of configuration, and of dependencies. Turn these on in every repository that holds customer data ([security.md](security.md)). |
 
 To turn one on, add `"<plugin>@ascentwright": true` under `enabledPlugins` in the repository's
 `.claude/settings.json`, then run the install script.
