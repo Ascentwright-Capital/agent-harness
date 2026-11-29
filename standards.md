@@ -11,7 +11,16 @@ Breaking one is a bug, even if every check passes.
 2. No personal data in logs, and no production data outside production.
 3. Every change reaches `main` through a pull request. Nobody pushes to `main` directly or force
    pushes it.
-4. Never merge your own pull request. Ken reviews and merges.
+4. Never merge your own pull request. The reviewer named in "Who reviews" below reviews and merges.
+5. Every hard rule in [security.md](security.md) holds: customer data backed up daily and
+   restore-tested, never copied out of production, never read by the team without a recorded
+   reason, and never sent to an outside service the product has not allowed by name.
+
+## Who reviews
+
+- Code, server and infrastructure: Fausto (Fae) reviews and merges.
+- Copy, knowledge and coworker settings: Arthur, through Claude, as today (D-73).
+- A repository's `AGENTS.md` can name a different reviewer for that repository.
 
 ## Where things live
 
@@ -26,7 +35,7 @@ Breaking one is a bug, even if every check passes.
   `<type>` is `feat`, `fix`, `refactor`, `docs`, `chore`, `style` or `test`.
 - Commit and pull request titles start with `[Feat]`, `[Fix]`, `[Refactor]`, `[Docs]`, `[Chore]`,
   `[Style]` or `[Test]` and end with the issue ID, for example `[Feat] Add booking form (AP-12)`.
-- Ken is the sole author. Never credit an AI in a commit, pull request, issue or comment: no
+- The person you work for is the author. Never credit an AI in a commit, pull request, issue or comment: no
   `Co-Authored-By` an AI tool, no "Generated with", no `Claude-Session` line or Claude link, and no
   "Requested by" line. Commit as the person you work for, never as an AI. In Claude Code a hook refuses them
   ([`templates/claude-hooks/block-ai-credit.sh`](templates/claude-hooks/block-ai-credit.sh)), and
@@ -57,10 +66,22 @@ Breaking one is a bug, even if every check passes.
 - Run every check the repository's `AGENTS.md` lists before you open a pull request.
 - Run your change and look at it before you open a pull request, then put the proof in it ("Show it
   working" above). Passing tests are not proof that a screen looks right.
-- Ask Ken before you touch a database schema, payments, authentication, personal data, production
-  infrastructure, or DNS.
+- Ask the reviewer before you touch a database schema, payments, authentication, personal data,
+  backups, production infrastructure, or DNS. Follow [security.md](security.md) on every change.
 - When something cost you time, add it to the repository's pitfalls with its fix. When a rule can
   become a lint or a test, make it one and delete the prose.
+
+## The same tools on every laptop
+
+Arthur, Fausto and anyone else who codes for Ascentwright use Claude Code with the same set-up:
+
+- The repository's `.claude/settings.json` from [`templates/claude-settings.json`](templates/claude-settings.json),
+  which loads `.agents/shared` and turns on the core [skill stack](skills.md), Modern Web Guidance
+  included.
+- The personal file [`templates/user-CLAUDE.md`](templates/user-CLAUDE.md) copied to
+  `~/.claude/CLAUDE.md`, so the hard rules apply even in a folder that is not yet a repository.
+- Every product repository mounts this harness. A repository without `.agents/shared` is set up as
+  in [`workflows/new-repo.md`](workflows/new-repo.md) in its next pull request.
 
 ## Web code
 
