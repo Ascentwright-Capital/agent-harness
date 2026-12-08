@@ -41,6 +41,16 @@ Listed in the marketplace and off by default. Turn one on in the repository that
 | `frontend-design`, `webapp-testing`, `skill-creator` | [anthropics/skills](https://github.com/anthropics/skills) | Building an interface, testing a web app with Playwright, writing a skill. |
 | `web-design-guidelines`, `react-best-practices` | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | Reviewing UI code; React and Next.js performance. |
 | `differential-review`, `insecure-defaults`, `supply-chain-risk-auditor` | [trailofbits/skills](https://github.com/trailofbits/skills) | Security review of a change, of configuration, and of dependencies. |
+| `agent-skills` | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | Spec, plan and build in files that survive a long session: `/spec`, `/plan`, `/build`, plus review, test and launch checklists. Overlaps `pstack` and `mattpocock-skills`; pick one planning flow per repository. |
+| `security-scan` | [Anthropic's Claude Security plugin](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-security) | A full security scan of a repository or a branch, with verified findings and patch files: `/security-scan:claude-security`. A scan costs many tokens and asks first. Runs hooks that guard its own agents. |
+| `stripe-best-practices` | [stripe/ai](https://github.com/stripe/ai/tree/main/skills/stripe-best-practices) | Payments, webhooks, Connect, billing and tax done Stripe's way. Payments still need Ken's yes. |
+| `supabase` | [supabase/agent-skills](https://github.com/supabase/agent-skills) | Supabase Auth, row level security, migrations and Postgres performance. Adds Supabase's docs-only MCP server, which reads no project data. |
+| `expo` | [expo/skills](https://github.com/expo/skills) | React Native apps with Expo: setup, UI, EAS builds and updates, App Store rules. Name the skill in the prompt. |
+| `playwright-cli` | [microsoft/playwright-cli](https://github.com/microsoft/playwright-cli) | Click through an app in a real browser from the shell and write re-runnable tests. Needs `npm install -g @playwright/cli`. |
+| `scroll-craft` | [nateherkai/scroll-craft](https://github.com/nateherkai/scroll-craft) | Scroll-driven websites with a screenshot checker. Build from your own images; its image generation needs a paid kie.ai key that stays out of every repository. |
+| `humanizer` | [blader/humanizer](https://github.com/blader/humanizer) | Rewrite copy that reads as AI-written, keeping what it says. |
+| `google-workspace-cli` | [googleworkspace/cli](https://github.com/googleworkspace/cli) | Gmail, Drive, Calendar, Docs, Sheets and Slides from the shell (95 skills). Needs the `gws` binary and each person's own Google Cloud OAuth sign-in. |
+| `openseo` | [every-app/open-seo](https://github.com/every-app/open-seo) | Keyword, competitor, backlink and site audits over real search data. Connects to OpenSEO's hosted MCP server, which needs a paid OpenSEO account. |
 
 To turn one on, add `"<plugin>@ascentwright": true` under `enabledPlugins` in the repository's
 `.claude/settings.json`, then run the install script.

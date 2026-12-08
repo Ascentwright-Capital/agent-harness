@@ -199,6 +199,154 @@
         "path": "plugins/supply-chain-risk-auditor",
         "sha": "e4dd0bb5b15535f7c5a0834187dffba6ac37e4ff"
       }
+    },
+    {
+      "name": "agent-skills",
+      "description": "Opt-in. Addy Osmani's engineering lifecycle skills: /spec, /plan, /build with a check per task, plus review, testing, security and performance references. Its session-start hook is not wired by the plugin.",
+      "category": "engineering",
+      "homepage": "https://github.com/addyosmani/agent-skills",
+      "license": "MIT",
+      "defaultEnabled": false,
+      "source": {
+        "source": "github",
+        "repo": "addyosmani/agent-skills",
+        "sha": "57d90c8b288b6d87787e6451f24af6e095ef4488"
+      }
+    },
+    {
+      "name": "security-scan",
+      "description": "Opt-in. Anthropic's Claude Security: agents scan a repository or a branch for vulnerabilities, verify each finding and suggest patch files. A scan costs many tokens and asks before it starts. Runs hooks that guard its own agents' shell commands.",
+      "category": "security",
+      "homepage": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-security",
+      "license": "Apache-2.0",
+      "defaultEnabled": false,
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/claude-plugins-official.git",
+        "path": "plugins/claude-security",
+        "sha": "c089d18a459b7dbe7f9bef0b72051eff412c5f80"
+      }
+    },
+    {
+      "name": "stripe-best-practices",
+      "description": "Opt-in. Stripe's own rules for payments, webhooks, Connect, billing and tax. Only this skill, not the full Stripe plugin.",
+      "category": "engineering",
+      "homepage": "https://github.com/stripe/ai/tree/main/skills/stripe-best-practices",
+      "license": "MIT",
+      "defaultEnabled": false,
+      "strict": false,
+      "skills": [
+        "./skills/stripe-best-practices"
+      ],
+      "source": {
+        "source": "github",
+        "repo": "stripe/ai",
+        "sha": "2946882adfee307ac5f3ab9954595df375d630a7"
+      }
+    },
+    {
+      "name": "supabase",
+      "description": "Opt-in. Supabase's official skills: Auth, row level security, migrations, Edge Functions, and Postgres performance rules.",
+      "category": "engineering",
+      "homepage": "https://github.com/supabase/agent-skills",
+      "license": "MIT",
+      "defaultEnabled": false,
+      "strict": false,
+      "skills": [
+        "./skills/supabase",
+        "./skills/supabase-postgres-best-practices"
+      ],
+      "source": {
+        "source": "github",
+        "repo": "supabase/agent-skills",
+        "sha": "c9be0e931b7930f7d02126d04774d904c381e7d7"
+      }
+    },
+    {
+      "name": "expo",
+      "description": "Opt-in. Expo's official skills for React Native apps: setup, UI, EAS builds and updates, App Store rules. Name the skill in the prompt; they do not always load on their own.",
+      "category": "engineering",
+      "homepage": "https://github.com/expo/skills",
+      "license": "MIT",
+      "defaultEnabled": false,
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/expo/skills.git",
+        "path": "plugins/expo",
+        "sha": "73052129b6d06f19b5687235cda582ab8d085cf3"
+      }
+    },
+    {
+      "name": "playwright-cli",
+      "description": "Opt-in. Microsoft's Playwright CLI skill: drive a real browser from the shell to click through an app and write re-runnable tests, lighter on context than an MCP server. Needs `npm install -g @playwright/cli`.",
+      "category": "engineering",
+      "homepage": "https://github.com/microsoft/playwright-cli",
+      "license": "Apache-2.0",
+      "defaultEnabled": false,
+      "strict": false,
+      "skills": [
+        "./skills/playwright-cli"
+      ],
+      "source": {
+        "source": "github",
+        "repo": "microsoft/playwright-cli",
+        "sha": "57a222af808cdabefb76413a8f4f10f8562e4ca2"
+      }
+    },
+    {
+      "name": "scroll-craft",
+      "description": "Opt-in. Nate Herk's Scrollcraft: scroll-driven website engine, design rules and a screenshot checker. Use your own images; its optional image generation needs a paid kie.ai key, which no repository holds.",
+      "category": "design",
+      "homepage": "https://github.com/nateherkai/scroll-craft",
+      "license": "MIT",
+      "defaultEnabled": false,
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/nateherkai/scroll-craft.git",
+        "path": "plugins/nateherk-design",
+        "sha": "75d81f74e83692add18cd7a8a8e078b8a887a579"
+      }
+    },
+    {
+      "name": "humanizer",
+      "description": "Opt-in. Siqi Chen's Humanizer: rewrites text that reads as AI-written (forced triads, not-X-but-Y, hype words) while keeping its meaning. For website and product copy.",
+      "category": "writing",
+      "homepage": "https://github.com/blader/humanizer",
+      "license": "MIT",
+      "defaultEnabled": false,
+      "source": {
+        "source": "github",
+        "repo": "blader/humanizer",
+        "sha": "a32f24407364c74c812b43c15926d638bee1e072"
+      }
+    },
+    {
+      "name": "google-workspace-cli",
+      "description": "Opt-in. Google's Workspace CLI skills (gws, 95 skills): Gmail, Drive, Calendar, Docs, Sheets, Slides, Tasks and ready-made recipes from the shell, for agents outside the Claude apps. Needs the `gws` binary and a Google Cloud OAuth client that each person signs in to; no repository holds its credentials. Sending mail still needs the person's yes.",
+      "category": "productivity",
+      "homepage": "https://github.com/googleworkspace/cli",
+      "license": "Apache-2.0",
+      "defaultEnabled": false,
+      "strict": false,
+      "source": {
+        "source": "github",
+        "repo": "googleworkspace/cli",
+        "sha": "8e945eed02a8230af122ec6247cc218d28c1f1ce"
+      }
+    },
+    {
+      "name": "openseo",
+      "description": "Opt-in. OpenSEO: keyword, competitor, backlink and site audit workflows over real search data. Connects to OpenSEO's hosted MCP server, which needs an OpenSEO account (paid) and keeps the data on their servers.",
+      "category": "marketing",
+      "homepage": "https://github.com/every-app/open-seo",
+      "license": "MIT",
+      "defaultEnabled": false,
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/every-app/open-seo.git",
+        "path": "plugins/openseo",
+        "sha": "67c22388ece0ed8a7cdc0ea99120875263459a53"
+      }
     }
   ]
 }
