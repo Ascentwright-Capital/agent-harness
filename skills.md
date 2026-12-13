@@ -40,6 +40,7 @@ Listed in the marketplace and off by default. Turn one on in the repository that
 | `impeccable` | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Frontend design polish, audit and critique. Runs hooks after edits. |
 | `frontend-design`, `webapp-testing`, `skill-creator` | [anthropics/skills](https://github.com/anthropics/skills) | Building an interface, testing a web app with Playwright, writing a skill. |
 | `web-design-guidelines`, `react-best-practices` | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | Reviewing UI code; React and Next.js performance. |
+| `graphify` | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Fewer tokens on a large or unfamiliar codebase: `/graphify:graphify .` builds a map of the code once, then Claude answers "where is X, what calls Y" from the map. Code is parsed locally with no model and no telemetry; docs and PDFs in the map go through the session's own model. Needs `uv`; its hooks and MCP server run the pinned `graphifyy==0.9.129` through `uvx`. Add `graphify-out/` to `.gitignore`. |
 | `differential-review`, `insecure-defaults`, `supply-chain-risk-auditor` | [trailofbits/skills](https://github.com/trailofbits/skills) | Security review of a change, of configuration, and of dependencies. |
 
 To turn one on, add `"<plugin>@ascentwright": true` under `enabledPlugins` in the repository's
