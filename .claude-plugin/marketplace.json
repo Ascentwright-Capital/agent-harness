@@ -159,6 +159,19 @@
       }
     },
     {
+      "name": "graphify",
+      "description": "Opt-in. Graphify: a local map of the repository (functions, files and how they connect) that Claude queries instead of re-reading files. Needs uv.",
+      "category": "engineering",
+      "homepage": "https://github.com/Graphify-Labs/graphify",
+      "license": "Apache-2.0",
+      "defaultEnabled": false,
+      "source": {
+        "source": "github",
+        "repo": "Graphify-Labs/graphify",
+        "sha": "10e7522ede1b4ddd1421bdc6c710988dfe9bc35a"
+      }
+    },
+    {
       "name": "differential-review",
       "description": "Opt-in. Trail of Bits: security-focused review of a code change.",
       "category": "security",
