@@ -199,6 +199,19 @@
         "path": "plugins/supply-chain-risk-auditor",
         "sha": "e4dd0bb5b15535f7c5a0834187dffba6ac37e4ff"
       }
+    },
+    {
+      "name": "ecc",
+      "description": "Opt-in. Affaan Mustafa's Everything Claude Code (ECC 2.2.3): 427 skills and commands, 72 agents, a chrome-devtools MCP server and hooks on every tool call. About 35,000 tokens in every session; most people should copy single skills instead.",
+      "category": "engineering",
+      "homepage": "https://github.com/affaan-m/ECC",
+      "license": "MIT",
+      "defaultEnabled": false,
+      "source": {
+        "source": "github",
+        "repo": "affaan-m/ECC",
+        "sha": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      }
     }
   ]
 }

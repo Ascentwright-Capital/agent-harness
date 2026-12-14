@@ -41,6 +41,11 @@ Listed in the marketplace and off by default. Turn one on in the repository that
 | `frontend-design`, `webapp-testing`, `skill-creator` | [anthropics/skills](https://github.com/anthropics/skills) | Building an interface, testing a web app with Playwright, writing a skill. |
 | `web-design-guidelines`, `react-best-practices` | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | Reviewing UI code; React and Next.js performance. |
 | `differential-review`, `insecure-defaults`, `supply-chain-risk-auditor` | [trailofbits/skills](https://github.com/trailofbits/skills) | Security review of a change, of configuration, and of dependencies. |
+| `ecc` | [affaan-m/ECC](https://github.com/affaan-m/ECC) (Everything Claude Code) | A large catalogue: 427 skills and commands (FastAPI, Python testing, Postgres, migrations, API design, verification loop, investor materials, production scheduling and more) and 72 agents. Turning it on adds about 35,000 tokens to every session, a `chrome-devtools` MCP server, and hooks on every tool call that keep a local skill-use log in the home folder. Most people should copy the few skills they need instead, see below. |
+
+To use a few ECC skills without its hooks, copy those skill folders from the pinned commit into
+`~/.claude/skills/`. Each is a plain `SKILL.md` with no scripts. Before copying, check that no skill
+of the same name is already installed.
 
 To turn one on, add `"<plugin>@ascentwright": true` under `enabledPlugins` in the repository's
 `.claude/settings.json`, then run the install script.
